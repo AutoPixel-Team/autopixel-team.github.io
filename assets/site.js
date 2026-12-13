@@ -46,9 +46,26 @@
     modal.querySelector('[data-close]').addEventListener('click', () => modal.close());
     modal.addEventListener('click', e => { if (e.target === modal) { const r = modal.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) modal.close(); } });
   }
+  // Demo videos: autoplay muted loop, but always pausable (and paused for reduced-motion users).
+  const reduceMotion = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function playVideo(video) { const p = video.play(); if (p && typeof p.catch === 'function') p.catch(() => {}); }
+  document.querySelectorAll('[data-video-toggle]').forEach(button => {
+    const video = document.getElementById(button.getAttribute('aria-controls'));
+    if (!video) { button.hidden = true; return; }
+    const sync = () => { button.textContent = video.paused ? '재생' : '일시정지'; };
+    if (reduceMotion) { video.autoplay = false; video.removeAttribute('autoplay'); video.pause(); video.dataset.userPaused = 'true'; }
+    button.addEventListener('click', () => {
+      if (video.paused) { delete video.dataset.userPaused; playVideo(video); } else { video.dataset.userPaused = 'true'; video.pause(); }
+    });
+    video.addEventListener('play', () => { const panel = video.closest('[data-demo-panel]'); if (panel && panel.hidden) video.pause(); });
+    video.addEventListener('play', sync); video.addEventListener('pause', sync); sync();
+  });
   document.querySelectorAll('[data-demo-target]').forEach(button => button.addEventListener('click', () => {
     const target = button.dataset.demoTarget;
     document.querySelectorAll('[data-demo-target]').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
-    document.querySelectorAll('[data-demo-panel]').forEach(panel => { panel.hidden = panel.dataset.demoPanel !== target; });
+    document.querySelectorAll('[data-demo-panel]').forEach(panel => {
+      panel.hidden = panel.dataset.demoPanel !== target;
+      panel.querySelectorAll('video').forEach(video => { if (panel.hidden) video.pause(); else if (!video.dataset.userPaused) playVideo(video); });
+    });
   }));
 })();
