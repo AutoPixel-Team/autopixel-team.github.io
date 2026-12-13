@@ -1,0 +1,41 @@
+/* Deliberately scoped to existing detail pages. demo.html and policy pages do not load this file. */
+body.ys-legacy{font-family:"Malgun Gothic",system-ui,sans-serif;font-size:16px;overflow-wrap:break-word}
+.ys-legacy #main-content{display:block}.ys-legacy .ys-release-note{max-width:1092px;margin:30px auto 0;padding:22px 25px;background:#edf1f7;border:1px solid #d6dfe9;border-radius:5px;color:#233447;font-size:15px;line-height:1.7}.ys-legacy .ys-release-note strong{font-size:17px}.ys-legacy .ys-release-note p{margin:8px 0}.ys-legacy .ys-release-note a{color:#334bce;text-decoration:underline}.ys-legacy .ys-footer{margin-top:0}.ys-legacy .ys-subnav a:first-child{font-size:14px}.ys-legacy img{height:auto;max-width:100%}.ys-legacy .filter-btn{min-height:44px}
+@media(max-width:760px){.ys-legacy .container{padding-left:20px!important;padding-right:20px!important;max-width:100%!important}.ys-legacy .ys-release-note{margin:20px 20px 0;padding:20px}.ys-legacy h1{font-size:32px!important;line-height:1.4!important;word-break:keep-all}.ys-legacy .hero-stats,.ys-legacy .hero-badges,.ys-legacy .filter-bar,.ys-legacy .template-filters{flex-wrap:wrap;gap:12px}.ys-legacy .release-header{align-items:flex-start;gap:20px}.ys-legacy .release-card{padding:24px 20px}.ys-legacy .footer-inner{display:block}.ys-legacy .filter-btn{font-size:14px!important;padding:10px 14px!important}.ys-legacy .tpl-filter-bar{flex-wrap:wrap}.ys-legacy .subnav{position:static}.ys-legacy .ys-footer .ys-wrap{width:calc(100% - 40px)}}
+@media(max-width:480px){.ys-legacy .release-header{flex-direction:column}.ys-legacy .btn-download-version{max-width:100%;white-space:normal;text-align:center}.ys-legacy .tpl-grid,.ys-legacy .category-grid,.ys-legacy .example-grid{grid-template-columns:minmax(0,1fr)!important}.ys-legacy .hero-section{padding-top:40px!important}.ys-legacy .sandbox-gallery{grid-template-columns:minmax(0,1fr)!important}.ys-legacy .cta-buttons{flex-direction:column;align-items:stretch}.ys-legacy .hero-stats{display:grid!important;grid-template-columns:1fr 1fr!important;gap:16px!important}}
+
+/* Retain the existing feature content while matching the YoonSoft design system. */
+body.ys-legacy{--bg:#fff;--surface:#fff;--surface-hover:#f3f5f6;--border:#dce2e5;--border-hover:#c5cdd2;--text-main:#182329;--text-sub:#59676e;--text-muted:#68757b;--primary:#242b30;--primary-hover:#3d464c;--primary-light:#f1f3f4;--primary-border:#dce2e5;--accent-emerald:#465159;--accent-emerald-light:#f1f3f4;--accent-sky:#465159;--accent-sky-light:#f1f3f4;--accent-purple:#465159;--accent-purple-light:#f1f3f4;background:#fff;font-family:"Malgun Gothic",system-ui,sans-serif;line-height:1.8;word-break:keep-all;overflow-x:clip}
+.ys-legacy .hero,.ys-legacy .guide-hero,.ys-legacy .hero-section{background:#fff;text-align:left;padding:64px 0 40px}
+.ys-legacy .hero h1,.ys-legacy .guide-hero h1,.ys-legacy .hero-section h1{font-size:38px;font-weight:650;line-height:1.45;letter-spacing:-1.1px;color:#182329;max-width:1000px}
+.ys-legacy .hero p,.ys-legacy .guide-hero p,.ys-legacy .hero-section p{margin:20px 0 0;max-width:800px;color:#59676e;font-size:16px;line-height:1.9}
+.ys-legacy .hero .gradient-text{background:none;-webkit-background-clip:initial;background-clip:initial;-webkit-text-fill-color:currentColor;color:#182329}
+.ys-legacy .hero .badge-pill,.ys-legacy .hero .hero-stats{display:none!important}
+.ys-legacy .badge-pill,.ys-legacy .hero-tag{background:#f1f3f4;border-color:#dce2e5;color:#465159;font-weight:550;box-shadow:none}
+.ys-legacy .filter-nav{justify-content:flex-start;gap:10px;flex-wrap:wrap;margin-top:0;margin-bottom:32px}
+.ys-legacy .filter-btn{border-radius:4px;box-shadow:none;font-weight:550;font-size:14px;padding:11px 17px;transform:none}
+.ys-legacy .filter-btn.active{background:#242b30;border-color:#242b30;color:#fff;box-shadow:none}
+.ys-legacy .tpl-card{border-radius:6px;box-shadow:none;transform:none}
+.ys-legacy .tpl-card:hover{box-shadow:none;transform:none;border-color:#aeb8bf}
+.ys-legacy .tpl-badge,.ys-legacy .badge-indigo,.ys-legacy .badge-sky,.ys-legacy .badge-emerald,.ys-legacy .badge-amber,.ys-legacy .badge-purple{background:#f1f3f4;color:#465159;border-color:#dce2e5;box-shadow:none;font-weight:550}
+.ys-legacy .tpl-title{font-size:20px;font-weight:650;line-height:1.6;letter-spacing:-.5px}
+.ys-legacy .tpl-desc{font-size:15px;line-height:1.85;color:#59676e}
+.ys-legacy .tpl-flow-box{background:#f6f7f8;border-color:#e1e6e9;border-radius:4px}
+.ys-legacy .tpl-flow-item strong,.ys-legacy .tpl-mode-tag{color:#465159}
+.ys-legacy .sandbox-section,.ys-legacy .sandbox-gallery,.ys-legacy .sandbox-feature,.ys-legacy .sandbox-card{box-shadow:none}
+.ys-legacy .transfer-box{background:#f1f3f4;border-color:#dce2e5;box-shadow:none}
+.ys-legacy .step-transition-banner{background:#f1f3f4;border-color:#dce2e5;border-radius:6px;box-shadow:none}
+.ys-legacy .step-transition-banner h3{font-weight:650;line-height:1.6}
+.ys-legacy .cta-box{background:#f3f5f6;border:1px solid #dce2e5;border-radius:6px;color:#182329;text-align:left;padding:36px 40px;margin-bottom:60px;box-shadow:none}
+.ys-legacy .cta-box h2{font-size:27px;line-height:1.5;font-weight:650;letter-spacing:-.7px;color:#182329}
+.ys-legacy .cta-box p{font-size:16px;color:#59676e;line-height:1.9;max-width:740px;margin:15px 0 24px;word-break:keep-all;overflow-wrap:normal}
+.ys-legacy .cta-box>div{justify-content:flex-start!important;gap:12px!important;flex-wrap:wrap}
+.ys-legacy .cta-box .btn-cta-large{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:12px 20px;border-radius:4px;border:1px solid #242b30!important;background:#242b30!important;color:#fff!important;box-shadow:none!important;font-size:15px;font-weight:600;min-height:48px;transform:none!important}
+.ys-legacy .cta-box .btn-cta-large:last-child{background:#fff!important;color:#242b30!important;border-color:#c8d0d5!important}
+.ys-legacy .ys-release-note{background:#f3f5f6;border-color:#dce2e5;color:#182329}
+.ys-legacy .ys-release-note a{color:#242b30}
+/* Release QA: improve contrast of existing secondary labels without layout changes. */
+body.ys-legacy{--text-muted:#59676e}
+.ys-legacy .t-arrow{color:#59676e}
+.ys-legacy [style*="color: #16A34A"]{color:#147338!important}
+@media(max-width:760px){.ys-legacy .hero,.ys-legacy .guide-hero,.ys-legacy .hero-section{padding:38px 0 28px!important}.ys-legacy .hero h1,.ys-legacy .guide-hero h1,.ys-legacy .hero-section h1{font-size:29px!important;line-height:1.5!important;letter-spacing:-.8px}.ys-legacy .hero p,.ys-legacy .guide-hero p,.ys-legacy .hero-section p{font-size:15px;line-height:1.9;margin-top:16px}.ys-legacy .filter-nav{gap:8px;margin-bottom:24px}.ys-legacy .filter-btn{font-size:14px!important;padding:10px 12px!important}.ys-legacy .cta-box{padding:26px 22px;margin-bottom:40px}.ys-legacy .cta-box h2{font-size:23px}.ys-legacy .cta-box p{font-size:15px}.ys-legacy .cta-box .btn-cta-large{width:100%}}

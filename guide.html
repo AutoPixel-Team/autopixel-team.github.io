@@ -6,10 +6,7 @@
     <title>AutoPixel Studio - 백그라운드 이미지 매크로 실전 기능 가이드</title>
     <meta name="description" content="초경량 간편 모드부터 정밀 스튜디오까지, 실제 프로그램 화면으로 쉽게 배우는 백그라운드 이미지 매크로 AutoPixel Studio 실전 사용 설명서입니다.">
     <meta name="keywords" content="이미지 매크로, 이미지 매크로 가이드, 백그라운드 매크로, 화면인식 매크로, AutoPixel">
-    <link rel="canonical" href="https://autopixel-team.github.io/guide.html">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
-    <link rel="preconnect" href="https://cdn.jsdelivr.net">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
     <style>
         :root {
             --bg: #F8FAFC;
@@ -562,9 +559,17 @@
             .footer-inner { flex-direction: column; text-align: center; }
         }
     </style>
-    <link rel="stylesheet" href="components/header.css">
+    <meta property="og:type" content="website">
+<meta property="og:title" content="AutoPixel Studio - 백그라운드 이미지 매크로 실전 기능 가이드">
+<meta property="og:description" content="초경량 간편 모드부터 정밀 스튜디오까지, 실제 프로그램 화면으로 쉽게 배우는 백그라운드 이미지 매크로 AutoPixel Studio 실전 사용 설명서입니다.">
+<meta property="og:image" content="https://yoonsoft.kr/web_assets/studio_mode_preview.png">
+<link rel="canonical" href="https://yoonsoft.kr/guide.html">
+<meta property="og:url" content="https://yoonsoft.kr/guide.html">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/legacy.css">
+<script src="/assets/site.js" defer></script>
 </head>
-<body>
+<body class="ys-legacy">
 
     <!-- Header / Navigation (통일 표준) -->
     <!-- Master Global Header Template -->
@@ -573,35 +578,12 @@
 <!-- Master Global Header Template -->
 <!-- Master Global Header Template -->
 <!-- Master Global Header Template -->
-<header class="site-header">
-    <div class="header-container">
-        <a href="index.html" class="logo-box">
-            <span class="logo-badge">AP</span>
-            <span>AutoPixel Studio</span>
-        </a>
-        <nav class="nav-links">
-            <a href="index.html" class="">메인 소개</a>
-            <a href="templates.html" class="">실전 템플릿</a>
-            <a href="guide.html" class="nav-active">기능 가이드</a>
-            <a href="updates.html" class="">업데이트 내역</a>
-            <a href="https://open.kakao.com/o/sHxYUkNi" target="_blank">1:1 소통방</a>
-        </nav>
-        <div class="nav-actions">
-            <a href="https://apps.microsoft.com/detail/9NRSF4S9WG12" target="_blank" class="btn-store-nav">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
-                    <path d="M1 1H10.5V10.5H1V1Z" fill="#F25022"/>
-                    <path d="M13.5 1H23V10.5H13.5V1Z" fill="#7FBA00"/>
-                    <path d="M1 13.5H10.5V23H1V13.5Z" fill="#00A4EF"/>
-                    <path d="M13.5 13.5H23V23H13.5V13.5Z" fill="#FFB900"/>
-                </svg>
-                <span>Store 다운로드</span>
-            </a>
-            <a href="https://github.com/AutoPixel-Team/AutoPixel-Release/releases/latest/download/AutoPixel_Studio.exe" class="btn-exe-nav">
-                무설치 EXE
-            </a>
-        </div>
-    </div>
-</header>
+<a class="ys-skip" href="#main-content">본문으로 건너뛰기</a>
+<header class="ys-header"><div class="ys-header-inner">
+<a class="ys-brand" href="/" aria-label="YoonSoft 홈"><span class="ys-brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>YoonSoft</a>
+<button class="ys-menu-toggle" type="button" aria-expanded="false" aria-controls="ys-navigation">메뉴</button>
+<nav id="ys-navigation" class="ys-navigation" aria-label="주 메뉴"><a href="/autopixel/" aria-current="page">AutoPixel Studio</a><a href="/pocketlife/">Pocket Life</a><a href="/about/">회사 소개</a><a href="/support/" class="ys-nav-support">고객지원</a></nav></div></header><nav class="ys-subnav" aria-label="AutoPixel Studio 메뉴"><div class="ys-subnav-inner"><a href="/autopixel/">AutoPixel Studio</a><div class="ys-subnav-actions"><a class="ys-subnav-download" href="https://apps.microsoft.com/detail/9NRSF4S9WG12" aria-label="Microsoft Store 다운로드">Store</a><a class="ys-subnav-download" href="https://github.com/AutoPixel-Team/AutoPixel-Release/releases/latest/download/AutoPixel_Studio.exe" aria-label="무설치 EXE 다운로드">EXE</a></div><div class="ys-subnav-links"><a href="/templates.html">실전 템플릿</a><a href="/guide.html" aria-current="page">기능 가이드</a><a href="/updates.html">업데이트</a><a href="/autopixel/support/">제품 지원</a></div></div></nav>
+<main id="main-content">
 
     <div class="container">
         <!-- Hero Section -->
@@ -647,7 +629,7 @@
                             <div>AutoPixel Studio - 간편 모드</div>
                             <div style="font-size: 11px; color: var(--primary); font-weight: 700;">460 × 680</div>
                         </div>
-                        <img src="web_assets/compact_preview.png" alt="AutoPixel Studio 간편 모드 실제 화면" class="compact-mockup-img">
+                        <img src="web_assets/compact_preview.png" alt="AutoPixel Studio 간편 모드 실제 화면" class="compact-mockup-img" width="456" height="706" loading="lazy" decoding="async">
                     </div>
                 </div>
 
@@ -717,7 +699,7 @@
                     <div>AutoPixel Studio - 정밀 스튜디오 전체 작업 공간</div>
                     <div style="font-size: 11px; color: var(--text-muted); font-weight: 700;">1200 × 750 (고화질 스튜디오)</div>
                 </div>
-                <img src="web_assets/studio_mode_preview.png" alt="AutoPixel Studio 정밀 스튜디오 전체 작업 공간 화면" class="ui-visual-img">
+                <img src="web_assets/studio_mode_preview.png" alt="AutoPixel Studio 정밀 스튜디오 전체 작업 공간 화면" class="ui-visual-img" width="1280" height="850" loading="lazy" decoding="async">
                 <div class="ui-visual-caption">
                     <span>[상단] 2단 마스터 툴바 & 창 바인딩 / 해상도 제어</span>
                     <span>[좌측] 이미지 템플릿 매니저 & 스마트 캡처</span>
@@ -739,7 +721,7 @@
                 <!-- Crop Card 1: Project Bar -->
                 <div class="feature-card">
                     <div class="feature-crop-box">
-                        <img src="web_assets/crops/crop_btn_new_open_save.png" alt="+ 새 프로젝트 / 열기 / 저장">
+                        <img src="web_assets/crops/crop_btn_new_open_save.png" alt="+ 새 프로젝트 / 열기 / 저장" width="196" height="34" loading="lazy" decoding="async">
                     </div>
                     <div class="feature-card-body">
                         <div class="feature-card-header">
@@ -758,7 +740,7 @@
                 <!-- Crop Card 2: Target Select Bar -->
                 <div class="feature-card">
                     <div class="feature-crop-box">
-                        <img src="web_assets/crops/crop_btn_target_select.png" alt="대상 창 / 창 선택 / 새로고침 / 창 확인">
+                        <img src="web_assets/crops/crop_btn_target_select.png" alt="대상 창 / 창 선택 / 새로고침 / 창 확인" width="388" height="34" loading="lazy" decoding="async">
                     </div>
                     <div class="feature-card-body">
                         <div class="feature-card-header">
@@ -777,7 +759,7 @@
                 <!-- Crop Card 3: Execution Control Bar -->
                 <div class="feature-card">
                     <div class="feature-crop-box">
-                        <img src="web_assets/crops/crop_btn_start_stop.png" alt="시작 (F5) / 테스트 (F6) / 정지 (F7)">
+                        <img src="web_assets/crops/crop_btn_start_stop.png" alt="시작 (F5) / 테스트 (F6) / 정지 (F7)" width="296" height="36" loading="lazy" decoding="async">
                     </div>
                     <div class="feature-card-body">
                         <div class="feature-card-header">
@@ -796,7 +778,7 @@
                 <!-- Crop Card 4: Background Input & Loop -->
                 <div class="feature-card">
                     <div class="feature-crop-box">
-                        <img src="web_assets/crops/crop_btn_bg_mode.png" alt="조작: 백그라운드 (무간섭) / 반복: 무한 반복 (0)">
+                        <img src="web_assets/crops/crop_btn_bg_mode.png" alt="조작: 백그라운드 (무간섭) / 반복: 무한 반복 (0)" width="327" height="36" loading="lazy" decoding="async">
                     </div>
                     <div class="feature-card-body">
                         <div class="feature-card-header">
@@ -832,7 +814,7 @@
                     <div>AutoPixel Studio - 실시간 비전 자동 추적 & 위치 보정 시연</div>
                     <div style="font-size: 11px; color: #16A34A; font-weight: 700;">✦ 일반 매크로(오류) vs AutoPixel(적중)</div>
                 </div>
-                <img src="web_assets/autopixel_tracking_demo.gif" alt="창 위치 및 크기 변경 시 실시간 비전 자동 추적 시연 영상" class="ui-visual-img">
+                <img src="web_assets/autopixel_tracking_demo.gif" alt="창 위치 및 크기 변경 시 실시간 비전 자동 추적 시연 영상" class="ui-visual-img" width="760" height="500" loading="lazy" decoding="async">
                 <div class="ui-visual-caption">
                     <span>[비교 검증] 일반 매크로는 창 이동 시 과거 좌표를 허공 클릭하여 오류 발생</span>
                     <span>[AutoPixel] 실시간 비전 추적 엔진이 이동된 버튼을 끝까지 락온하여 안정적으로 클릭 적중</span>
@@ -851,7 +833,7 @@
             <div class="feature-grid">
                 <div class="feature-card feature-card-wide">
                     <div class="feature-crop-box">
-                        <img src="web_assets/crops/crop_btn_scale_restore.png" alt="현재 창 크기 동기화 및 비율 조절 / 기억 / 복원 바">
+                        <img src="web_assets/crops/crop_btn_scale_restore.png" alt="현재 창 크기 동기화 및 비율 조절 / 기억 / 복원 바" width="605" height="37" loading="lazy" decoding="async">
                     </div>
                     <div class="feature-card-body">
                         <div class="feature-card-header">
@@ -860,7 +842,7 @@
                         </div>
                         <div class="feature-desc">
                             - <strong>비율 조절:</strong> 가로 픽셀을 입력하면 표준 16:9 비율에 맞추어 세로 픽셀을 자동 계산하여 대상 창 크기를 즉시 일괄 조정합니다.<br>
-                            - <strong>기억:</strong> 타깃 이미지를 최초 캡처할 당시의 완벽한 가로x세로 해상도를 메타데이터에 스냅샷으로 저장합니다.<br>
+                            - <strong>기억:</strong> 타깃 이미지를 최초 캡처할 당시의 기존 가로x세로 해상도를 메타데이터에 스냅샷으로 저장합니다.<br>
                             - <strong>복원:</strong> 사용자가 창 크기를 임의로 드래그하여 흐트러뜨려도, [복원] 클릭 한 번으로 기준 크기로 강제 원상 복구합니다.
                         </div>
                         <div class="feature-tip">
@@ -883,8 +865,8 @@
                 <!-- Crop Card: 1-click & 3sec capture -->
                 <div class="feature-card">
                     <div class="feature-crop-box" style="flex-direction: column; gap: 8px;">
-                        <img src="web_assets/crops/crop_btn_auto_step.png" alt="캡처 스텝 자동 생성">
-                        <img src="web_assets/crops/crop_btn_3sec_capture.png" alt="화면 캡처 / 3초 캡처 / + 파일 추가">
+                        <img src="web_assets/crops/crop_btn_auto_step.png" alt="캡처 스텝 자동 생성" width="271" height="44" loading="lazy" decoding="async">
+                        <img src="web_assets/crops/crop_btn_3sec_capture.png" alt="화면 캡처 / 3초 캡처 / + 파일 추가" width="270" height="43" loading="lazy" decoding="async">
                     </div>
                     <div class="feature-card-body">
                         <div class="feature-card-header">
@@ -904,7 +886,7 @@
                 <!-- Crop Card: Confidence & Canny Edge -->
                 <div class="feature-card">
                     <div class="feature-crop-box">
-                        <img src="web_assets/crops/crop_btn_confidence_edge.png" alt="인식 임계치 슬라이더 & Canny 엣지 매칭">
+                        <img src="web_assets/crops/crop_btn_confidence_edge.png" alt="인식 임계치 슬라이더 & Canny 엣지 매칭" width="256" height="76" loading="lazy" decoding="async">
                     </div>
                     <div class="feature-card-body">
                         <div class="feature-card-header">
@@ -924,7 +906,7 @@
                 <!-- Crop Card: ROI & Test -->
                 <div class="feature-card feature-card-wide">
                     <div class="feature-crop-box">
-                        <img src="web_assets/crops/crop_btn_roi_test.png" alt="서칭 영역 지정 (드래그 지정/캡처/전체) 및 인식 테스트">
+                        <img src="web_assets/crops/crop_btn_roi_test.png" alt="서칭 영역 지정 (드래그 지정/캡처/전체) 및 인식 테스트" width="252" height="161" loading="lazy" decoding="async">
                     </div>
                     <div class="feature-card-body">
                         <div class="feature-card-header">
@@ -962,7 +944,7 @@
                     <div>AutoPixel Studio - 3대 워크플로우 뷰 전환 & 플로우차트 도식도 실시간 시연</div>
                     <div style="font-size: 11px; color: var(--primary); font-weight: 700;">✦ 카드 ➔ 표 ➔ 플로우차트 원클릭 전환</div>
                 </div>
-                <img src="web_assets/autopixel_studio_demo.gif" alt="AutoPixel Studio 3대 워크플로우 뷰 및 플로우차트 시연 영상" class="ui-visual-img">
+                <img src="web_assets/autopixel_studio_demo.gif" alt="AutoPixel Studio 3대 워크플로우 뷰 및 플로우차트 시연 영상" class="ui-visual-img" width="760" height="500" loading="lazy" decoding="async">
                 <div class="ui-visual-caption">
                     <span>[카드 타임라인] 직관적인 썸네일과 스텝 카드로 시퀀스 조망</span>
                     <span>[클래식 표 뷰] 수십 개의 동작 스텝을 엑셀처럼 컴팩트하게 일괄 검토</span>
@@ -974,7 +956,7 @@
                 <!-- Crop Card: 3-way tabs -->
                 <div class="feature-card">
                     <div class="feature-crop-box">
-                        <img src="web_assets/crops/crop_btn_timeline_tabs.png" alt="카드 타임라인 / 클래식 표 뷰 / 알고리즘 플로우차트 탭">
+                        <img src="web_assets/crops/crop_btn_timeline_tabs.png" alt="카드 타임라인 / 클래식 표 뷰 / 알고리즘 플로우차트 탭" width="357" height="48" loading="lazy" decoding="async">
                     </div>
                     <div class="feature-card-body">
                         <div class="feature-card-header">
@@ -995,8 +977,8 @@
                 <!-- Crop Card: Undo / Redo & Step Management -->
                 <div class="feature-card">
                     <div class="feature-crop-box" style="flex-direction: column; gap: 8px;">
-                        <img src="web_assets/crops/crop_btn_add_dup_del.png" alt="빠른 추가 / 스텝 추가 / 복제 / 편집 / 삭제">
-                        <img src="web_assets/crops/crop_btn_undo_redo.png" alt="위로 / 아래로 / 되돌리기 / 다시실행">
+                        <img src="web_assets/crops/crop_btn_add_dup_del.png" alt="빠른 추가 / 스텝 추가 / 복제 / 편집 / 삭제" width="335" height="40" loading="lazy" decoding="async">
+                        <img src="web_assets/crops/crop_btn_undo_redo.png" alt="위로 / 아래로 / 되돌리기 / 다시실행" width="327" height="40" loading="lazy" decoding="async">
                     </div>
                     <div class="feature-card-body">
                         <div class="feature-card-header">
@@ -1032,9 +1014,9 @@
                         <div class="ui-dot"></div>
                     </div>
                     <div>AutoPixel Studio - 돌발 팝업 감지 & 무중단 복귀 조건 분기 실시간 시연</div>
-                    <div style="font-size: 11px; color: #16A34A; font-weight: 700;">✦ 24시간 무중단 자동화 보장</div>
+                    <div style="font-size: 11px; color: #16A34A; font-weight: 700;">✦ 돌발 팝업 감지·조건 분기 시연</div>
                 </div>
-                <img src="web_assets/autopixel_condition_demo.gif" alt="돌발 팝업 감지 및 지능형 조건 분기 시연 영상" class="ui-visual-img">
+                <img src="web_assets/autopixel_condition_demo.gif" alt="돌발 팝업 감지 및 지능형 조건 분기 시연 영상" class="ui-visual-img" width="760" height="500" loading="lazy" decoding="async">
                 <div class="ui-visual-caption">
                     <span>[1. 평상시 가동] 본 작업 백그라운드 가상 클릭 진행</span>
                     <span>[2. 돌발 팝업 감지] 화면에 예기치 못한 알림·오류창 출현 즉시 감지</span>
@@ -1113,21 +1095,11 @@
     </div>
 
     <!-- Footer -->
-    <footer>
-        <div class="container footer-inner">
-            <div>
-                © 2026 YoonSoft. All rights reserved. AutoPixel Studio is a software product of YoonSoft. 본 도구는 업무 효율 향상을 위한 화면 인식 자동화 소프트웨어입니다.
-            </div>
-            <div class="footer-links">
-                <a href="index.html">메인 소개</a>
-                <a href="templates.html">실전 템플릿</a>
-                <a href="guide.html">기능 가이드</a>
-                <a href="updates.html">업데이트 내역</a>
-                <a href="privacy.html">개인정보처리방침</a>
-                <a href="https://open.kakao.com/o/sHxYUkNi" target="_blank">1:1 소통방</a>
-            </div>
-        </div>
-    </footer>
+    </main>
+<footer class="ys-footer"><div class="ys-wrap"><div class="ys-footer-top">
+<div><a class="ys-footer-name" href="/">YoonSoft</a><p>쓰임과 즐거움을 만드는 소프트웨어.</p><p>윤소프트 · 독립 소프트웨어 브랜드</p></div>
+<div class="ys-footer-links"><div><strong>제품</strong><a href="/autopixel/">AutoPixel Studio</a><a href="/pocketlife/">Pocket Life</a></div><div><strong>YoonSoft</strong><a href="/about/">회사 소개</a><a href="/support/">고객지원</a><a href="mailto:admin@yoonsoft.kr">이메일 문의</a></div></div></div>
+<div class="ys-footer-bottom"><span>© 2026 YoonSoft. All rights reserved.</span><div class="ys-footer-legal"><a href="/privacy.html">AutoPixel 개인정보처리방침</a><a href="/pocketlife/privacy/">Pocket Life 개인정보처리방침</a><a href="/pocketlife/account-deletion/">계정 삭제 안내</a></div></div></div></footer>
 
 </body>
 </html>
